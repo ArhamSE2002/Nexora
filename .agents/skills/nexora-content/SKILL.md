@@ -26,6 +26,8 @@ Every topic lecture must offer a three-level depth switcher so learners can choo
    - Displays the **full suite (3 to 5+ animations)** combining 3D WebGL models and specialized 2D SVG/Canvas animations across multiple representations.
 
 ## 3. Multi-Animation & Labeled Interactive Diagram Rules
+- **Topic-specific animations:** Every topic must load animations tailored directly to its own phenomenon (never reuse generic chapter-wide filler across distinct topics like Gravitation, Refraction, Radioactivity, Equilibrium, or Electrochemistry).
+- **Post-animation description & lecture continuation:** Immediately after every interactive animation panel, include a structured walkthrough block describing what the learner is observing in that model, an analytical note (in Detailed tier), and a narrative transition continuing the lecture to the next concept.
 - **Multiple animations per lecture:** Never rely on a single static or lonely animation when a concept spans multiple mechanisms (e.g., macro motion vs force-time graph vs friction boundary; circuit loop vs I-V curve vs power dissipation; atomic shell vs energy-level emission vs periodic trend).
 - **Mandatory headings & labels:** Every 3D and 2D animation panel must display a clear heading, concise subtitle, and visible part labels (both on-canvas/SVG callouts and interactive legend items).
 - **Mandatory hover / focus inspection:** Every labeled part in both 3D WebGL scenes (via `THREE.Raycaster` + `userData.partInfo`) and 2D SVG/Canvas animations (via pointer hover + keyboard focus) must reveal a tooltip or live inspector readout explaining what that component is, what it does, and how it responds to parameter changes.

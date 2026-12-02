@@ -1604,7 +1604,61 @@ body.nx-is-home .nx-footer {
 .nx-anim-stack {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 28px;
+}
+
+.nx-anim-unit {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nx-anim-narrative {
+  padding: 16px 20px;
+  background: var(--bg-surface-paper, #faf8f5);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--accent-primary);
+  border-radius: 10px;
+  color: var(--text-dark-primary);
+}
+
+.nx-anim-narrative-head {
+  margin-bottom: 8px;
+}
+
+.nx-anim-stage-num {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #b45309;
+  margin-bottom: 3px;
+}
+
+.nx-anim-narrative-head h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark-primary);
+}
+
+.nx-anim-narrative p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-dark-secondary);
+}
+
+.nx-anim-narrative .nx-anim-deep {
+  padding: 8px 12px;
+  background: rgba(59, 130, 246, 0.08);
+  border-radius: 6px;
+  color: var(--text-dark-primary);
+}
+
+.nx-anim-narrative .nx-anim-cont {
+  color: var(--text-dark-primary);
 }
 
 .nx-2d-stage-box {

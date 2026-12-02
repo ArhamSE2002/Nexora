@@ -1313,17 +1313,33 @@ function renderTopicLecturePage(main, topicId) {
       cleanupMountedSuite();
       labMount.innerHTML = '<div class="nx-anim-stack"></div>';
       const stack = labMount.querySelector('.nx-anim-stack');
-      tier.animations.forEach(animId => {
+      tier.animations.forEach((animEntry, idx) => {
+        const animObj = typeof animEntry === 'string' ? { id: animEntry } : animEntry;
+        const unit = document.createElement('div');
+        unit.className = 'nx-anim-unit';
+
         const slot = document.createElement('div');
         slot.className = 'nx-anim-slot';
-        stack.appendChild(slot);
-        const factory = labFactories[animId];
-        if (factory) {
-          const handle = factory(slot);
-          if (handle) depthHandles.push(handle);
-        } else {
-          const handle = mountConceptExplorerLab(slot, topic);
-          if (handle) depthHandles.push(handle);
+        unit.appendChild(slot);
+        stack.appendChild(unit);
+
+        const factory = labFactories[animObj.id];
+        const handle = factory ? factory(slot, animObj.options || {}) : mountConceptExplorerLab(slot, topic);
+        if (handle) depthHandles.push(handle);
+
+        if (animObj.observation || animObj.continuation) {
+          const narrative = document.createElement('article');
+          narrative.className = 'nx-anim-narrative';
+          narrative.innerHTML = `
+            <div class="nx-anim-narrative-head">
+              <span class="nx-anim-stage-num">Simulation ${idx + 1} Walkthrough</span>
+              ${animObj.bridgeTitle ? `<h3>${esc(animObj.bridgeTitle)}</h3>` : ''}
+            </div>
+            ${animObj.observation ? `<p class="nx-anim-obs"><strong>What to observe:</strong> ${esc(animObj.observation)}</p>` : ''}
+            ${animObj.deepNote ? `<p class="nx-anim-deep"><strong>Analytical insight:</strong> ${esc(animObj.deepNote)}</p>` : ''}
+            ${animObj.continuation ? `<p class="nx-anim-cont"><strong>Continuing the lecture:</strong> ${esc(animObj.continuation)}</p>` : ''}
+          `;
+          unit.appendChild(narrative);
         }
       });
       if (lecture.includeBatteryAcademy) {
