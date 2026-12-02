@@ -1,0 +1,25 @@
+# Nexora — Interactive Visual Learning Platform
+
+> See the mechanism. Own the idea.
+
+Nexora is an interactive visual learning studio built with Three.js WebGL 3D laboratories and labeled 2D Canvas/SVG animations across 87 structured topics and 11 disciplines. Every Physics and Chemistry topic adapts across three explanation depths (**Precise**, **Medium**, **Detailed**), dynamically scaling both explanation rigor and the number of interactive animations.
+
+## Core Learning Architecture
+- **Explanation Depth Levels**:
+  - **Precise**: Core definition, governing formula, key principles, and 1 primary interactive simulation.
+  - **Medium**: Step-by-step physical or chemical mechanism, symbol/unit tables, real-world boundaries, and 2–3 combined 3D + 2D labeled animations.
+  - **Detailed**: Extensive theoretical narrative, worked numerical derivations, microscopic-to-macroscopic links, common misconceptions, multi-question checks, and 4 interactive 3D + 2D animations.
+- **Interactive Diagram Standard**: Every 3D and 2D simulation includes headings, part callout labels, and hover/focus inspection tooltips explaining component roles.
+
+## Priority Science Subjects (Full Multi-Animation & 3-Tier Depth)
+- **Physics (`#subject/physics`)**:
+  - Mechanics (`#chapter/ch-phys-mech`): Motion, Velocity, Acceleration, Newton's Laws of Motion (`#topic/phys-newtons-laws`), Friction, Momentum, Work Energy & Power, Gravitation, Circular Motion.
+  - Waves & Optics (`#chapter/ch-phys-waves`): Wave Properties, Sound Waves, Reflection, Refraction, Lenses, Interference, Electromagnetic Waves.
+  - Electricity & Magnetism (`#chapter/ch-phys-elec`): Electric Charge, Electric Fields, Voltage & Current, Resistance, Ohm's Law & Electric Circuits (`#topic/phys-ohms-law`), Electrical Circuits, Capacitors, Magnetic Fields, Electromagnetic Induction.
+  - Modern Physics (`#chapter/ch-phys-mod`): Atomic Structure, Radioactivity, Nuclear Fission & Fusion, Quantum Physics, Relativity, Semiconductors.
+- **Chemistry (`#subject/chemistry`)**:
+  - Atomic & Bonding Foundations (`#chapter/ch-chem-core`): Atomic Structure (`#topic/chem-atom`), Periodic Table, Chemical Bonding, Chemical Reactions, Balancing Equations, Acids & Bases, States of Matter.
+  - Quantitative & Applied Chemistry (`#chapter/ch-chem-quant`): Mole Concept, Stoichiometry, Thermochemistry, Electrochemistry, Organic Chemistry, Polymers, Reaction Rates, Chemical Equilibrium.
+
+## Additional Catalogue Domains
+- Mathematics (`#subject/mathematics`), Biology (`#subject/biology`), Computer Science & Technology (`#subject/computer-science`), Engineering & Battery Technology (`#subject/engineering`), Business & Economics (`#subject/business-economics`), History & Geography (`#subject/history-geography`), Astronomy & Space (`#subject/astronomy`), Psychology (`#subject/psychology`), and Everyday Science (`#subject/everyday-science`).

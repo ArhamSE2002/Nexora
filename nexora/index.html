@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090b" />
+  <meta name="description" content="Nexora is an interactive 3D visual learning platform for Physics, Chemistry, Biology, Mathematics, Engineering, and Everyday Science. Manipulate live WebGL 3D simulations and 2D diagrams across Precise, Medium, and Detailed explanation depths." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Nexora | Interactive 3D Science & Engineering Learning Platform" />
+  <meta property="og:description" content="See the mechanism. Own the idea. Explore 87 concepts with live Three.js 3D laboratories, labeled 2D physics and chemistry animations, and adjustable explanation depth." />
+  <meta property="og:type" content="website" />
+  <title>Nexora | See the mechanism. Own the idea.</title>
+  <script type="application/ld+json" id="nxSiteSchema">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Nexora",
+    "alternateName": "Nexora Visual Learning Studio",
+    "description": "Interactive 3D visual learning platform teaching Physics, Chemistry, Biology, Mathematics, Computer Science, Engineering, and Everyday Science through manipulable WebGL simulations and labeled 2D animations.",
+    "inLanguage": "en",
+    "publisher": {
+      "@type": "EducationalOrganization",
+      "name": "Nexora",
+      "slogan": "See the mechanism. Own the idea."
+    }
+  }
+  </script>
+  <script type="application/ld+json" id="nxDynamicSchema"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/nexora.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+  <div class="nx-boot-loader" id="nxBootLoader" role="status" aria-live="polite" aria-busy="true">
+    <div class="nx-boot-card">
+      <div class="nx-boot-brand" translate="no">
+        <span class="nx-brand-orb" aria-hidden="true"></span>
+        <div>
+          <span class="nx-boot-name">Nexora</span>
+          <span class="nx-boot-tag">See the mechanism. Own the idea.</span>
+        </div>
+      </div>
+      <div class="nx-boot-bar" aria-hidden="true">
+        <div class="nx-boot-fill" id="nxBootFill" style="width:18%;"></div>
+      </div>
+      <div class="nx-boot-meta mono">
+        <span id="nxBootLabel">Loading 3D studio…</span>
+        <span id="nxBootPct">18%</span>
+      </div>
+    </div>
+  </div>
+  <a href="#nxMain" class="nx-skip-link">Skip to content</a>
+  <div class="nx-shell">
+    <!-- Top Navigation -->
+    <header class="nx-nav" id="nxNav">
+      <div class="nx-nav-inner">
+        <a href="#home" class="nx-brand" data-route="home" translate="no">
+          <svg class="nx-brand-mark" viewBox="0 0 28 28" width="26" height="26" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="10.5" stroke="#f59e0b" stroke-width="1.6" stroke-opacity="0.7" />
+            <ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-28 14 14)" stroke="#fbbf24" stroke-width="1.5" />
+            <circle cx="14" cy="14" r="3" fill="#fbbf24" />
+          </svg>
+          <span class="nx-brand-name">Nexora</span>
+        </a>
+
+        <nav class="nx-nav-links" id="nxNavLinks" aria-label="Main navigation">
+          <a href="#explore" class="nx-nav-link" data-route="explore">Explore</a>
+          <a href="#subjects" class="nx-nav-link" data-route="subjects">Subjects</a>
+          <a href="#discover" class="nx-nav-link" data-route="discover">3D Labs</a>
+          <a href="#about" class="nx-nav-link" data-route="about">About</a>
+        </nav>
+
+        <div class="nx-nav-actions">
+          <button type="button" class="nx-search-trigger" id="nxNavSearchBtn" aria-label="Search topics">
+            <i data-lucide="search" aria-hidden="true"></i>
+            <span class="nx-hide-sm">Search</span>
+            <kbd class="nx-kbd nx-hide-sm">Ctrl&nbsp;K</kbd>
+          </button>
+          <a href="#discover" class="nx-nav-cta nx-hide-sm">Open labs</a>
+          <button type="button" class="nx-icon-btn nx-mobile-toggle" id="nxMobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nxNavLinks">
+            <i data-lucide="menu" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Viewport -->
+    <main id="nxMain" class="nx-main" tabindex="-1"></main>
+
+    <!-- Footer -->
+    <footer class="nx-footer">
+      <div class="nx-container nx-footer-grid">
+        <div>
+          <a href="#home" class="nx-brand" data-route="home" translate="no">
+            <svg class="nx-brand-mark" viewBox="0 0 28 28" width="24" height="24" fill="none" aria-hidden="true">
+              <circle cx="14" cy="14" r="10.5" stroke="#f59e0b" stroke-width="1.6" stroke-opacity="0.7" />
+              <ellipse cx="14" cy="14" rx="12" ry="5" transform="rotate(-28 14 14)" stroke="#fbbf24" stroke-width="1.5" />
+              <circle cx="14" cy="14" r="3" fill="#fbbf24" />
+            </svg>
+            <span class="nx-brand-name">Nexora</span>
+          </a>
+          <p class="nx-footer-desc">
+            See the mechanism. Own the idea. Interactive 3D laboratories and models across 11 disciplines.
+          </p>
+        </div>
+        <div>
+          <h3 class="nx-footer-heading">Explore</h3>
+          <ul class="nx-footer-list">
+            <li><a href="#explore" data-route="explore">All topics</a></li>
+            <li><a href="#subjects" data-route="subjects">Subject catalogue</a></li>
+            <li><a href="#discover" data-route="discover">Interactive 3D labs</a></li>
+            <li><a href="#about" data-route="about">About Nexora</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="nx-footer-heading">Core subjects</h3>
+          <ul class="nx-footer-list">
+            <li><a href="#subject/physics" data-route="subject/physics">Physics</a></li>
+            <li><a href="#subject/chemistry" data-route="subject/chemistry">Chemistry</a></li>
+            <li><a href="#subject/biology" data-route="subject/biology">Biology</a></li>
+            <li><a href="#subject/mathematics" data-route="subject/mathematics">Mathematics</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="nx-footer-heading">Applied domains</h3>
+          <ul class="nx-footer-list">
+            <li><a href="#subject/computer-science" data-route="subject/computer-science">Computer Science</a></li>
+            <li><a href="#subject/engineering" data-route="subject/engineering">Engineering &amp; Batteries</a></li>
+            <li><a href="#subject/astronomy" data-route="subject/astronomy">Astronomy &amp; Space</a></li>
+            <li><a href="#subject/everyday-science" data-route="subject/everyday-science">Everyday Science</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="nx-container nx-footer-bottom">
+        <span>Nexora Knowledge Universe</span>
+        <span>Built with WebGL Three.js and interactive SVG/Canvas labs</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Global Search Command Overlay -->
+  <div class="nx-search-modal" id="nxSearchModal" hidden role="dialog" aria-modal="true" aria-label="Search topics">
+    <div class="nx-search-backdrop" id="nxSearchBackdrop"></div>
+    <div class="nx-search-dialog">
+      <div class="nx-search-input-row">
+        <i data-lucide="search"></i>
+        <input
+          type="search"
+          id="nxModalSearchInput"
+          name="topicQuery"
+          placeholder="Search 87 topics, e.g. Newton’s laws…"
+          autocomplete="off"
+        />
+        <button type="button" class="nx-icon-btn" id="nxSearchCloseBtn" aria-label="Close search">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="nx-search-results" id="nxModalSearchResults"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
